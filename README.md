@@ -9,6 +9,7 @@ My interests include:
 - Governance & Systems Thinking
 - Business Intelligence
 - Research & Policy Analysis
+- Product Owner
 
 ## Experience
 - Data Analyst Intern at AB InBev (GITEC Leuven)
